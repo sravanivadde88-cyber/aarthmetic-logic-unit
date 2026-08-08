@@ -1,0 +1,30 @@
+ADD
+A = 10
+B = 5
+Expected = 15
+
+SUB
+A = 10
+B = 5
+Expected = 5
+
+AND
+A = 8'b10101010
+B = 8'b11001100
+
+OR
+A = 8'b10101010
+B = 8'b11001100
+
+XOR
+A = 8'b10101010
+B = 8'b11001100
+
+NOT
+A = 8'b10101010
+
+SHIFT LEFT
+A = 8'b00001111
+
+SHIFT RIGHT
+A = 8'b11110000

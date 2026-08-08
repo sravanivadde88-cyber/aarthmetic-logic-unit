@@ -1,0 +1,24 @@
+alu-design/
+│
+├── README.md
+│
+├── rtl/
+│   └── alu.sv
+│
+├── testbench/
+│   └── alu_tb.sv
+│
+├── simulation/
+│   ├── alu.vcd
+│   ├── waveform.png
+│   └── simulation_results.md
+│
+├── docs/
+│   ├── block_diagram.png
+│   ├── architecture.png
+│   └── design_specification.md
+│
+├── synthesis/
+│   └── synthesis_report.md
+│
+└── LICENSE
